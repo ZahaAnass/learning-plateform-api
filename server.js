@@ -2,7 +2,7 @@ const app = require('./config/app');
 const connectDB = require('./config/connect');
 const dotenv = require('dotenv');
 dotenv.config();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5000
 const startServer = async () => {
   try {
     await connectDB(process.env.MONGO_URI);
